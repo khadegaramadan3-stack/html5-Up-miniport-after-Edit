@@ -6,7 +6,22 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 */
-
+#top .button{
+	background-color: #4d4848;
+	border:none;
+	border-radius: 40px;
+}
+#top .button:hover{
+	background-color: #a42c2c;
+}
+footer .button:hover{
+	background-color: #a42c2c;
+}
+footer .button{
+	background-color: #4d4848;
+	border:none;
+	border-radius: 40px;
+}
 html, body, div, span, applet, object,
 iframe, h1, h2, h3, h4, h5, h6, p, blockquote,
 pre, a, abbr, acronym, address, big, cite,
@@ -28,8 +43,7 @@ section, summary, time, mark, audio, video {
 article, aside, details, figcaption, figure,
 footer, header, hgroup, menu, nav, section {
 	display: block;}
-
-body {
+body{
 	line-height: 1;
 }
 
@@ -2322,6 +2336,7 @@ input, select, textarea {
 
 					ul.social li a {
 						top: 0 !important;
+						color: #76095d;
 					}
 
 						ul.social li a:before {
@@ -2436,10 +2451,17 @@ input, select, textarea {
 					padding: 0;
 					box-shadow: none;
 					border-left: 0;
+					color: brown;
+					
 				}
 
 					#copyright li:first-child {
 						margin-top: 0;
+						
 					}
 
 	}
+	 .row #name ,#email,#subject,#message{
+background-color: white;
+	}
+	
